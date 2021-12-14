@@ -8,7 +8,7 @@ https://ifile.space/
 
 下载一位大佬用go语言开发的服务端
 
-不支持在 Docs 外粘贴 block
+
 
 **用之前我们可以使用一下大佬的demo体验一下**
 
